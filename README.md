@@ -1,7 +1,7 @@
 # Potato Leaf Disease Classification Using CNN
 
 A deep learning web application that identifies potato leaf diseases from uploaded leaf images. The project uses a Convolutional Neural Network (CNN) trained to classify potato leaves into three categories: Early Blight, Late Blight, and Healthy.
-
+ ## Demo Video ![link]([images-md/home.png](https://www.youtube.com/watch?v=hpyywfJPXQc&feature=youtu.be))
 ## Application Screenshots
 
 ### Home Page
